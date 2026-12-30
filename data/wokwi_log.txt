@@ -1,0 +1,1612 @@
+INFloatingINFloatingI2C0SDAI2C0SCL
+INT AD0 XCL XDA SDA SCL GND VCC
+MPU6050 Fall Detection Started
+Fixed Baseline Roll: 0.00
+Fixed Baseline Pitch: 0.00
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 0.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 66.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 206.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 141.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 125.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 120.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 120.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 120.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 135.53 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 163.47 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 174.73 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 174.73 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 174.73 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 204.02 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 174.73 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 167.60 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 179.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 179.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.13 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 171.78 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 191.07 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 203.97 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 203.97 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 210.16 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 188.94 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 172.77 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 172.56 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 172.55 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 172.68 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 172.68 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 172.68 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 172.55 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 172.55 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 172.55 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 172.55 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 164.95 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 130.76 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 122.08 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 122.22 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 122.02 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 122.02 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 122.08 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 122.08 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 122.08 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 122.08 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 122.08 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 111.09 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+UNUSUAL MOVEMENT DETECTED!
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 20.49 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 10.05 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 2.83 g | Gyroscope: 430.15 deg/s
+Roll: 90.00 | Pitch: -45.00
+Roll Change: 90.00 | Pitch Change: 45.00
+POTENTIAL FALL - CONFIRMING...
+--------------------------
+Acceleration: 2.83 g | Gyroscope: 430.15 deg/s
+Roll: 90.00 | Pitch: -45.00
+Roll Change: 90.00 | Pitch Change: 45.00
+FALL CONFIRMED!
+--------------------------
+Acceleration: 2.83 g | Gyroscope: 430.15 deg/s
+Roll: 90.00 | Pitch: -45.00
+Roll Change: 90.00 | Pitch Change: 45.00
+--------------------------
+Acceleration: 2.83 g | Gyroscope: 430.15 deg/s
+Roll: 90.00 | Pitch: -45.00
+Roll Change: 90.00 | Pitch Change: 45.00
+--------------------------
+Acceleration: 2.83 g | Gyroscope: 430.15 deg/s
+Roll: 90.00 | Pitch: -45.00
+Roll Change: 90.00 | Pitch Change: 45.00
+--------------------------
+Acceleration: 2.83 g | Gyroscope: 430.15 deg/s
+Roll: 90.00 | Pitch: -45.00
+Roll Change: 90.00 | Pitch Change: 45.00
+--------------------------
+Acceleration: 2.83 g | Gyroscope: 430.15 deg/s
+Roll: 90.00 | Pitch: -45.00
+Roll Change: 90.00 | Pitch Change: 45.00
+--------------------------
+Acceleration: 2.83 g | Gyroscope: 430.15 deg/s
+Roll: 90.00 | Pitch: -45.00
+Roll Change: 90.00 | Pitch Change: 45.00
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Roll Change: 0.00 | Pitch Change: 0.00
+NORMAL MOVEMENT
+--------------------------
+Acceleration: 1.00 g | Gyroscope: 6.00 deg/s
+Roll: 0.00 | Pitch: 0.00
+Rol
